@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" href="favicon-16x16.png" type="image/x-icon" />
+    <link rel="shortcut icon" href="favicon-32x32.png" type="image/x-icon" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Self Learning Material in Python & Machine Learning</title>
+  </head>
+  <body>
+    <div
+      id="menu-btn"
+      onclick="document.getElementById('sidebar').classList.toggle('open')"
+    >
+      ☰
+    </div>
+
+    <div id="sidebar">
+      <div class="brand">
+        <h1>Python & ML</h1>
+        <p>Self Learning Course</p>
+      </div>
+      <div id="progress-wrap">
+        <div id="progress-bar-track"><div id="progress-bar-fill"></div></div>
+        <div id="progress-label">0 / 0 topics complete</div>
+      </div>
+      <div id="phase-nav"></div>
+    </div>
+
+    <div id="main"><div id="content"></div></div>
+    <script src="script.js"></script>
+  </body>
+</html>
